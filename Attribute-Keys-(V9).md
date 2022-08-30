@@ -7,7 +7,7 @@ Here's a list of attribute keys used in the system that could go handy for you w
 * Current Health (HP): `data.health.value`
 * Max Health (最大HP): `data.health.max`
 * Current Fate points (因果力): `data.fate.value`
-* Max Fate points (初期因果力): `data.fate.max`
+* Initial Fate points (初期因果力): `data.fate.max`
 
 * Inventory max space: `data.inventory.maxSpace`
 * Fatigue: `data.attributes.fatigue`
