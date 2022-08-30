@@ -1,0 +1,3 @@
+Welcome to the lhtrpg wiki! Here you will find some useful documentation for Log Horizon TRPG's game system for FoundryVTT
+
+***
