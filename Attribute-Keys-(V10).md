@@ -48,13 +48,13 @@ The `<ability check>` part is swapped with these, depending on the ability check
 
 ## Battle Status
 
-* Attack Power (攻撃力): `system.battle-status.power.attack.mod`
-* Magic Power (魔力): `system.battle-status.power.magic.mod`
-* Restoration Power (回復力): `system.battle-status.power.restoration.mod`
-* Physical Defense (物理防御力): `system.battle-status.defense.phys.mod`
-* Magic Defense (魔法防御力): `system.battle-status.defense.magic.mod`
-* Initiative (行動力): `system.battle-status.initiative.mod`
-* Speed (移動力): `system.battle-status.speed.mod`
+* Attack Power (攻撃力): `system.battle-status.power.attack.mod`, `system.battle-status.power.attack.total`
+* Magic Power (魔力): `system.battle-status.power.magic.mod`, `system.battle-status.power.magic.total`
+* Restoration Power (回復力): `system.battle-status.power.restoration.mod`, `system.battle-status.power.restoration.total`
+* Physical Defense (物理防御力): `system.battle-status.defense.phys.mod`, `system.battle-status.defense.phys.total`
+* Magic Defense (魔法防御力): `system.battle-status.defense.magic.mod`, `system.battle-status.defense.magic.total`
+* Initiative (行動力): `system.battle-status.initiative.mod`, `system.battle-status.initiative.total`
+* Speed (移動力): `system.battle-status.speed.mod`, `system.battle-status.speed.total`
 
 
 ***
