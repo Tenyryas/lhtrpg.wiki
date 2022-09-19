@@ -69,3 +69,7 @@ Most of the keys are the same for monsters as for Player Characters, with a few 
 * Hate Multiplier (ヘイト倍率): `system.hateMultiplier`
 * Evasion Check (回避値): `system.checks.evasion`
 * Resistance Check (抵抗値): `system.checks.resistance`
+* Physical Defense (物理防御力): `system.battle-status.defense.phys`
+* Magic Defense (魔法防御力): `system.battle-status.defense.magic`
+* Initiative (行動力): `system.battle-status.initiative`
+* Speed (移動力): `system.battle-status.speed`
