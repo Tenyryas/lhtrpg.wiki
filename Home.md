@@ -2,5 +2,5 @@ Welcome to the lhtrpg wiki! Here you will find some useful documentation for Log
 
 ***
 
-* [Attribute Keys (V10)](https://github.com/Tenyryas/lhtrpg/wiki/Attribute-Keys-(V10))
+* [Attribute Keys (V10)](https://github.com/Tenyryas/lhtrpg/wiki/Attribute-Keys)
 * [(deprecated) Attribute Keys (V9)](https://github.com/Tenyryas/lhtrpg/wiki/(DEPRECATED)-Attribute-Keys-(V9))
